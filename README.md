@@ -91,6 +91,8 @@ Trimestre = "T" & FORMAT(D_Calendario[Date], "Q")
 | `D_Produtos_Detalhes[SK_ID]` ↔ `F_Vendas[SK_ID]` | 1:1 (Um para Um) | Único |
 | `D_Detalhes[SK_Detalhes]` ↔ `F_Vendas[SK_ID]` | 1:1 (Um para Um) | Único |
 
+## 📈 Resultado Final
+
 ![Diagrama do Modelo](starschema.png)
 
 ---
