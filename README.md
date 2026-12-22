@@ -1,5 +1,4 @@
-# 📊 Projeto 4.1 – Primeiros Passos com Power BI
-# 🌟 Modelagem Dimensional: Star Schema (Financial Sample)
+# 📊 Projeto 4.1 – Modelagem Dimensional: Star Schema (Financial Sample)
 
 ## 🎯 Objetivo e Visão Geral
 
